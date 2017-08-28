@@ -1,4 +1,4 @@
-Our first example using dgt is very simple:
+Let's expand on just opening a Window:
 
 ```
 import dgt;
