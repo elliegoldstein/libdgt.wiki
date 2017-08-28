@@ -20,7 +20,7 @@ A window should open up with a white background and it should pretty much do not
 
 ## New lines
 
-`Rectanglei camera = Rectanglei(0, 0, 800, 600);` creates a rectangle with its top-left at (0, 0), a width of 800, and a height of 600
+`Rectanglei camera = Rectanglei(0, 0, 800, 600);` creates a rectangle with its top-left at (0, 0), a width of 800, and a height of 600. (Note: The type is `Rectanglei` because it is a Rectangle made of integers, equivalent to `Rectangle!int`.)
 
 `while(window.isOpen)` does what you might expect: loops while the window is still open. The window will close if you click the 'X' button or for platform-specific things: `Alt-F4` is the preferred wait to close on Windows but on macOS you would use `CMD-Q`. This line takes care of all that for you.
 
