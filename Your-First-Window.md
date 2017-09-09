@@ -5,8 +5,7 @@ import dgt;
 
 void main()
 {
-    WindowConfig config;
-    Window window = Window("Your First Window", 800, 600, config);
+    Window window = Window("Your First Window", 800, 600, WindowConfig());
 }
 ```
 
@@ -20,6 +19,4 @@ Programmers experienced in D or a similar language may find the above snippet in
 
 `void main()` is where the program starts executing.
 
-`WindowConfig config;` creates a default window configuration. Later if we want to create a resizable, borderless, or fullscreen window we can come back here.
-
-`Window window = Window("Your First Window", 800, 600, config);` is the meat of this small program. `"Your First Window"` is the window title. `800` is the window width in pixels and `600` is the window height. Lastly, `config` tells your window the configuration which informs things like the initial state of the window.
+`Window window = Window("Your First Window", 800, 600, WindowConfig());` is the meat of this small program. `"Your First Window"` is the window title. `800` is the window width in pixels and `600` is the window height. Lastly, `WindowConfig` tells your window the configuration which informs things like the initial state of the window. We set no arguments so it uses the default configuration
