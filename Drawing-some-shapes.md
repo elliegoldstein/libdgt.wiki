@@ -5,12 +5,10 @@ import dgt;
 
 void main()
 {
-    WindowConfig config;
-    Window window = Window("Your First Window", 800, 600, config);
-    Rectanglei camera = Rectanglei(0, 0, 800, 600);
+    Window window = Window("Your First Window", 800, 600, WindowConfig());
     while(window.isOpen)
     {
-        window.begin(Color.white, camera);
+        window.begin(Color.white);
         window.draw(Color.blue, Circlei(400, 300, 40));
         window.draw(Color.red, Rectanglei(100, 0, 32, 32));
         window.end();
