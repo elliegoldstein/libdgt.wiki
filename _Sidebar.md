@@ -4,3 +4,5 @@
     - [[Keeping the Window Open|Keeping-the-Window-Open]]
     - [[Drawing Some Shapes|Drawing-some-shapes]]
     - [[Drawing Some Textures|Drawing-an-image]]
+    - [[Drawing Transformed Images|Drawing-images-with-transform]]
+    - [[Using Sprites For Transform|Using-Sprites-to-store-transformations]]
